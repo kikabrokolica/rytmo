@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#17181a"/>
+  <circle cx="105" cy="111" r="13" fill="#ff3b1f"/>
+  <circle cx="145" cy="82" r="7" fill="#f5b81f"/>
+  <circle cx="410" cy="382" r="12" fill="#ff3b1f"/>
+  <circle cx="374" cy="418" r="7" fill="#f5b81f"/>
+  <g transform="translate(139 85)" fill="#ff3b1f">
+    <path d="M4 4h46v46H4z M58 4h46v46H58z M112 4h46v46h-46z M166 4h46v46h-46z M4 58h46v46H4z M220 58h46v46h-46z M4 112h46v46H4z M220 112h46v46h-46z M4 166h46v46H4z M58 166h46v46H58z M112 166h46v46h-46z M166 166h46v46h-46z M4 220h46v46H4z M220 220h46v46h-46z M4 274h46v46H4z M220 274h46v46h-46z M4 328h46v46H4z M58 328h46v46H58z M112 328h46v46h-46z M166 328h46v46h-46z"/>
+  </g>
+  <g transform="translate(121 67)" fill="#f5b81f">
+    <path d="M4 4h46v46H4z M58 4h46v46H58z M112 4h46v46h-46z M166 4h46v46h-46z M4 58h46v46H4z M220 58h46v46h-46z M4 112h46v46H4z M220 112h46v46h-46z M4 166h46v46H4z M58 166h46v46H58z M112 166h46v46h-46z M166 166h46v46h-46z M4 220h46v46H4z M220 220h46v46h-46z M4 274h46v46H4z M220 274h46v46h-46z M4 328h46v46H4z M58 328h46v46H58z M112 328h46v46h-46z M166 328h46v46h-46z"/>
+  </g>
+</svg>
